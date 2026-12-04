@@ -1,0 +1,25 @@
+,Rebalancing,Strategy,Sharpe,Max drawdown (%),Turnover (x/yr)
+0,Daily (baseline),Trailing 20d,0.417,-19.855,11.154
+1,Daily (baseline),EWMA,0.484,-19.728,6.228
+2,Daily (baseline),HAR,0.418,-21.304,17.557
+3,Daily (baseline),GBM,0.399,-21.525,16.149
+4,Daily (baseline),LSTM,0.408,-20.959,12.874
+5,Daily (baseline),Ensemble,0.416,-21.124,14.071
+6,Weekly,Trailing 20d,0.384,-20.191,6.433
+7,Weekly,EWMA,0.448,-19.945,3.506
+8,Weekly,HAR,0.417,-21.246,6.598
+9,Weekly,GBM,0.369,-21.059,6.508
+10,Weekly,LSTM,0.388,-20.828,6.129
+11,Weekly,Ensemble,0.392,-21.073,6.025
+12,No-trade band 10%,Trailing 20d,0.439,-19.348,8.29
+13,No-trade band 10%,EWMA,0.491,-19.54,3.274
+14,No-trade band 10%,HAR,0.443,-21.067,13.343
+15,No-trade band 10%,GBM,0.44,-21.154,11.991
+16,No-trade band 10%,LSTM,0.433,-20.55,9.076
+17,No-trade band 10%,Ensemble,0.45,-20.772,9.608
+18,No-trade band 20%,Trailing 20d,0.447,-18.946,6.187
+19,No-trade band 20%,EWMA,0.487,-19.318,2.325
+20,No-trade band 20%,HAR,0.458,-21.404,7.211
+21,No-trade band 20%,GBM,0.486,-21.064,7.351
+22,No-trade band 20%,LSTM,0.421,-20.899,5.966
+23,No-trade band 20%,Ensemble,0.495,-20.83,5.494
