@@ -1,6 +1,6 @@
 # Forward-looking risk targeting: ML volatility forecasts vs the volatility-control rule
 
-AI for Finance, MiF AG-1 (IE University) - Final Capstone, Type A. Author: NAME SURNAME.
+AI for Finance, MiF AG-1 (IE University) - Final Capstone, Type A. Author: Macarena Sarmiento.
 
 **Question.** Can HAR, GARCH, ridge, gradient boosting and LSTM volatility forecasts manage the risk of a four-asset risk-parity portfolio (SPY, TLT, GLD, EEM) better than the trailing realized-volatility rule used by volatility-control funds, net of transaction costs?
 
